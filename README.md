@@ -1,0 +1,1 @@
+Media for https://github.com/autowarefoundation/auto_e2e/pull/246 (closed-loop runs of AutoE2E nuplan-epoch-5 on CARLA Town10HD `cut_in/left` through autoware_carla_scenario, with Cosmos3-Nano-Sim-Auto camera generation). Not part of the code.
